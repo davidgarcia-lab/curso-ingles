@@ -1,686 +1,269 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explora las rutas de Hello English! Aprende inglés paso a paso con audio en cada clase y ejercicios de práctica.">
+  <meta name="theme-color" content="#ffdcc2">
   <title>Hello English! | Escuela de Inglés</title>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <style>
-    :root{
-      --orange:#e8590c;
-      --orange-dark:#9a3412;
-      --orange-soft:#fff4e8;
-      --yellow:#fbbf24;
-
-      --brown:#2b1608;
-      --text:#1f2937;
-      --muted:#6b7280;
-      --line:#ead8c6;
-
-      --bg:#fff8f0;
-      --card:#ffffff;
-
-      --shadow:0 16px 40px rgba(120, 53, 15, .12);
-      --shadow-soft:0 8px 22px rgba(120, 53, 15, .10);
-    }
-
-    *{
-      box-sizing:border-box;
-    }
-
-    body{
-      margin:0;
-      font-family:Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-      color:var(--text);
-      background:
-        linear-gradient(180deg, #fff3df 0%, #fffaf5 45%, #ffffff 100%);
-      min-height:100vh;
-    }
-
-    header{
-      background:#ffffff;
-      border-bottom:1px solid #f0dfcf;
-      padding:16px 28px;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      
-    }
-
-    .brand{
-      display:flex;
-      align-items:center;
-      gap:12px;
-    }
-
-    .brand-logo{
-  width:50px;
-  height:50px;
-  border-radius:50%;
-  overflow:hidden;
-  flex:0 0 auto;
-  background:#fff;
-  box-shadow:0 8px 18px rgba(232,89,12,.25);
-}
-
-.brand-logo img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  display:block;
-}
-
-    .brand-title{
-      display:flex;
-      flex-direction:column;
-      line-height:1.1;
-    }
-
-    .brand-title strong{
-      font-size:1.15rem;
-      font-weight:800;
-      color:var(--brown);
-      letter-spacing:-.03em;
-    }
-
-    .brand-title span{
-      margin-top:3px;
-      font-size:.82rem;
-      color:var(--muted);
-      font-weight:500;
-    }
-
-    nav a{
-      text-decoration:none;
-      color:#fff;
-      background:var(--orange);
-      padding:10px 16px;
-      border-radius:999px;
-      font-weight:700;
-      font-size:.92rem;
-      box-shadow:0 8px 18px rgba(232,89,12,.22);
-      transition:.2s ease;
-    }
-
-    nav a:hover{
-      background:var(--orange-dark);
-      transform:translateY(-1px);
-    }
-
-    main{
-      max-width:1180px;
-      margin:0 auto;
-      padding:34px 20px 56px;
-    }
-
-    .intro{
-      display:grid;
-      grid-template-columns:1.1fr .9fr;
-      gap:26px;
-      align-items:stretch;
-      margin-bottom:28px;
-    }
-
-    .intro-main{
-      background:#ffffff;
-      border:1px solid #f0dfcf;
-      border-radius:26px;
-      padding:34px;
-      box-shadow:var(--shadow);
-    }
-
-    .eyebrow{
-      display:inline-flex;
-      align-items:center;
-      gap:8px;
-      color:var(--orange-dark);
-      background:var(--orange-soft);
-      border:1px solid #f3d2b5;
-      padding:8px 13px;
-      border-radius:999px;
-      font-size:.86rem;
-      font-weight:800;
-      margin-bottom:18px;
-    }
-
-    .intro h1{
-      margin:0;
-      max-width:720px;
-      color:var(--brown);
-      font-size:clamp(2rem, 4vw, 3.65rem);
-      line-height:1.02;
-      letter-spacing:-.07em;
-      font-weight:800;
-    }
-
-    .intro h1 span{
-      color:var(--orange);
-    }
-
-    .intro p{
-      margin:18px 0 0;
-      max-width:690px;
-      color:#4b5563;
-      font-size:1.05rem;
-      line-height:1.75;
-    }
-
-    .actions{
-      display:flex;
-      gap:12px;
-      flex-wrap:wrap;
-      margin-top:24px;
-    }
-
-    .btn{
-      display:inline-flex;
-      align-items:center;
-      justify-content:center;
-      min-height:46px;
-      padding:0 18px;
-      border-radius:999px;
-      text-decoration:none;
-      font-weight:800;
-      transition:.2s ease;
-    }
-
-    .btn-primary{
-      background:var(--orange);
-      color:#fff;
-      box-shadow:0 10px 20px rgba(232,89,12,.22);
-    }
-
-    .btn-primary:hover{
-      background:var(--orange-dark);
-      transform:translateY(-2px);
-    }
-
-    .btn-light{
-      background:#fff;
-      color:var(--orange-dark);
-      border:1px solid #efc6a6;
-    }
-
-    .btn-light:hover{
-      background:var(--orange-soft);
-      transform:translateY(-2px);
-    }
-
-    .intro-side{
-      display:grid;
-      gap:14px;
-    }
-
-    .stat-card{
-      background:#ffffff;
-      border:1px solid #f0dfcf;
-      border-radius:24px;
-      padding:24px;
-      box-shadow:var(--shadow-soft);
-    }
-
-    .stat-card .number{
-      display:block;
-      color:var(--orange);
-      font-size:2rem;
-      font-weight:800;
-      letter-spacing:-.05em;
-      margin-bottom:4px;
-    }
-
-    .stat-card strong{
-      display:block;
-      color:var(--brown);
-      font-size:1rem;
-      margin-bottom:6px;
-    }
-
-    .stat-card p{
-      margin:0;
-      color:var(--muted);
-      line-height:1.55;
-      font-size:.94rem;
-    }
-
-    .section{
-      background:#ffffff;
-      border:1px solid #f0dfcf;
-      border-radius:26px;
-      box-shadow:var(--shadow);
-      padding:28px;
-    }
-
-    .section-head{
-      display:flex;
-      align-items:flex-end;
-      justify-content:space-between;
-      gap:16px;
-      flex-wrap:wrap;
-      margin-bottom:22px;
-    }
-
-    .section-head h2{
-      margin:0;
-      color:var(--brown);
-      font-size:1.45rem;
-      font-weight:800;
-      letter-spacing:-.04em;
-    }
-
-    .section-head p{
-      margin:7px 0 0;
-      color:var(--muted);
-      line-height:1.6;
-    }
-
-    .tag{
-      background:#fff7ed;
-      color:var(--orange-dark);
-      border:1px solid #fed7aa;
-      border-radius:999px;
-      padding:9px 14px;
-      font-weight:800;
-      font-size:.86rem;
-      white-space:nowrap;
-    }
-
-    .courses{
-      list-style:none;
-      padding:0;
-      margin:0;
-      display:grid;
-      grid-template-columns:repeat(2, minmax(0, 1fr));
-      gap:14px;
-    }
-
-    .course{
-      display:flex;
-      align-items:center;
-      gap:14px;
-      min-height:92px;
-      padding:18px;
-      border-radius:18px;
-      text-decoration:none;
-      background:#fff;
-      color:var(--text);
-      border:1px solid #eee0d2;
-      transition:.2s ease;
-      position:relative;
-    }
-
-    .course:hover{
-      transform:translateY(-3px);
-      border-color:#f0b27a;
-      box-shadow:var(--shadow-soft);
-      background:#fffaf4;
-    }
-
-    .course-icon{
-      width:50px;
-      height:50px;
-      flex:0 0 auto;
-      border-radius:15px;
-      display:grid;
-      place-items:center;
-      background:#fff3df;
-      border:1px solid #f4d3ae;
-      font-size:1.25rem;
-    }
-
-    .course-text{
-      padding-right:22px;
-    }
-
-    .course-text strong{
-      display:block;
-      color:var(--brown);
-      font-size:1rem;
-      font-weight:800;
-      letter-spacing:-.02em;
-      margin-bottom:5px;
-    }
-
-    .course-text small{
-      display:block;
-      color:var(--muted);
-      font-size:.88rem;
-      line-height:1.45;
-      font-weight:500;
-    }
-
-    .arrow{
-      position:absolute;
-      right:18px;
-      color:#d8a16f;
-      font-size:1.5rem;
-      transition:.2s ease;
-    }
-
-    .course:hover .arrow{
-      right:14px;
-      color:var(--orange);
-    }
-
-    .closing{
-      margin-top:22px;
-      padding:18px 20px;
-      border-radius:20px;
-      background:linear-gradient(90deg, #fff7ed, #ffffff);
-      border:1px solid #fed7aa;
-      display:flex;
-      gap:12px;
-      align-items:flex-start;
-      color:#5f5147;
-      line-height:1.6;
-      font-size:.94rem;
-    }
-
-    .closing strong{
-      color:var(--orange-dark);
-    }
-
-    @media(max-width:900px){
-      .intro{
-        grid-template-columns:1fr;
-      }
-
-      .intro-side{
-        grid-template-columns:repeat(3, 1fr);
-      }
-    }
-
-    @media(max-width:760px){
-      header{
-        padding:14px 18px;
-      }
-
-      .brand-logo{
-        width:40px;
-        height:40px;
-      }
-
-      .brand-title strong{
-        font-size:1rem;
-      }
-
-      .brand-title span{
-        display:none;
-      }
-
-      nav a{
-        padding:9px 13px;
-        font-size:.86rem;
-      }
-
-      main{
-        padding:24px 16px 44px;
-      }
-
-      .intro-main{
-        padding:26px 22px;
-        border-radius:22px;
-      }
-
-      .intro h1{
-        font-size:2.35rem;
-      }
-
-      .intro p{
-        font-size:1rem;
-      }
-
-      .intro-side{
-        grid-template-columns:1fr;
-      }
-
-      .section{
-        padding:22px;
-        border-radius:22px;
-      }
-
-      .courses{
-        grid-template-columns:1fr;
-      }
-
-      .course{
-        min-height:84px;
-      }
-    }
-
-    @media(max-width:480px){
-      .actions{
-        flex-direction:column;
-      }
-
-      .btn{
-        width:100%;
-      }
-
-      .section-head{
-        align-items:flex-start;
-      }
-
-      .tag{
-        white-space:normal;
-      }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/portada.css">
+  <script src="js/portada.js" defer></script>
 </head>
-
-<body>
-
-  <header>
-    <div class="brand">
-        <div class="brand-logo">
-            <img src="descargas/imagenes/logo-hello-english2.jpg" alt="Logo Hello English">
+<body id="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio">
+        <img src="descargas/imagenes/logo-hello-english2.jpg" alt="" width="52" height="52">
+        <span>Hello English!<small>Escuela de Inglés</small></span>
+      </a>
+      <form class="search" role="search" hidden>
+        <button class="search-toggle" type="button" aria-label="Abrir buscador" aria-expanded="false" aria-controls="search-field">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        </button>
+        <label class="sr-only" for="route-search">Buscar clases por tema</label>
+        <div class="search-field" id="search-field">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <input id="route-search" type="search" placeholder="Busca clases por tema o ruta" autocomplete="off" aria-controls="search-results">
+          <button class="search-clear" type="button" aria-label="Limpiar búsqueda" hidden>×</button>
         </div>
-      <div class="brand-title">
-        <strong>Hello English!</strong>
-        <span>Escuela de Inglés</span>
-      </div>
+        <div class="search-panel" id="search-results" hidden>
+          <p class="search-status" role="status"></p>
+          <ul></ul>
+        </div>
+      </form>
     </div>
-
-    <nav>
-      <a href="#">Inicio</a>
-    </nav>
   </header>
 
-  <main>
-
-    <section class="intro">
-      <div class="intro-main">
-        <div class="eyebrow">🎧 Inglés claro, progresivo y con audio</div>
-
-        <h1>
-          Aprende inglés con una ruta simple, práctica y <span>ordenada.</span>
-        </h1>
-
-        <p>
-          Hello English! reúne cursos, audios, vocabulario, gramática,
-          pronunciación y materiales de práctica para estudiar paso a paso,
-          desde una base inicial hasta situaciones reales de conversación.
-        </p>
-
-        <div class="actions">
-          <a class="btn btn-primary" href="#cursos">Explorar cursos</a>
-          <a class="btn btn-light" href="English_on_the_go.html">Escuchar clases</a>
-        </div>
-      </div>
-
-      <div class="intro-side">
-        <div class="stat-card">
-          <span class="number">500+</span>
-          <strong>Clases disponibles</strong>
-          <p>Contenido organizado para avanzar de forma constante.</p>
-        </div>
-
-        <div class="stat-card">
-          <span class="number">10</span>
-          <strong>Secciones de estudio</strong>
-          <p>Rutas, gramática, pronunciación, vocabulario y más.</p>
-        </div>
-
-        <div class="stat-card">
-          <span class="number">24/7</span>
-          <strong>Acceso digital</strong>
-          <p>Estudia cuando quieras, desde cualquier dispositivo.</p>
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-photo" src="descargas/imagenes/portada/campana-hello-english.jpg" alt="" fetchpriority="high">
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <h1 id="hero-title">Atrévete a <em>hablar inglés.</em></h1>
+          <p>Escucha, practica y gana confianza para usar el inglés en situaciones de la vida real. Empieza desde tu nivel.</p>
+          <a class="button" href="#rutas">Encuentra tu ruta</a>
         </div>
       </div>
     </section>
 
-    <section class="section" id="cursos">
-      <div class="section-head">
-        <div>
-          <h2>Cursos y materiales</h2>
-          <p>Selecciona una sección para comenzar tu aprendizaje.</p>
-        </div>
-
-        <div class="tag">Plataforma de aprendizaje de inglés</div>
+    <section class="catalog wrap" id="rutas" aria-labelledby="rutas-title">
+      <div class="section-heading">
+        <h2 id="rutas-title">Rutas de aprendizaje</h2>
+        <p>Desde tus primeras conversaciones hasta el inglés para el trabajo.</p>
       </div>
-
-      <ul class="courses">
-
+      <p class="sr-only" id="route-track-help">Desliza las tarjetas o usa las flechas del teclado para recorrer las rutas en círculo.</p>
+      <div class="carousel-shell">
+      <ul class="course-grid" id="route-track" aria-describedby="route-track-help" tabindex="0">
         <li>
-          <a class="course" href="Hello_English_File.html">
-            <span class="course-icon">📁</span>
-            <span class="course-text">
-              <strong>Hello English! File</strong>
-              <small>Material organizado por lecciones para estudiar paso a paso.</small>
-            </span>
-            <span class="arrow">›</span>
-          </a>
+          <article class="course" aria-labelledby="Hello_English_File-title" data-topics="principiante básico intermedio gramática vocabulario">
+            <div class="course-art" aria-hidden="true">
+              <img src="descargas/imagenes/portada/publicidad121.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async" draggable="false">
+            </div>
+            <div class="course-info">
+              <div class="course-copy">
+                <h3 id="Hello_English_File-title">Hello English! File</h3>
+                <p class="course-level">A1 a B2</p>
+              </div>
+              <p class="course-description" id="Hello_English_File-details">Practica desde saludos y números hasta conversaciones cotidianas, con audio y escritura.</p>
+              <div class="course-actions">
+                <a class="course-link" href="Hello_English_File.html" aria-labelledby="Hello_English_File-title Hello_English_File-title-link"><span id="Hello_English_File-title-link">Ver temario</span></a>
+                <button class="course-details" type="button" aria-expanded="false" aria-controls="Hello_English_File-details" hidden>Ver detalles</button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="course" aria-labelledby="Hello_English_Navigate-title" data-topics="viajes alojamiento principiante básico intermedio">
+            <div class="course-art" aria-hidden="true">
+              <span class="navigate-mark">Hello English!<strong>Navigate</strong></span>
+            </div>
+            <div class="course-info">
+              <div class="course-copy">
+                <h3 id="Hello_English_Navigate-title">Hello English! Navigate</h3>
+                <p class="course-level">A1 a B2</p>
+              </div>
+              <p class="course-description" id="Hello_English_Navigate-details">Desenvuélvete en un hotel, conversa sobre tu trabajo y describe tu rutina.</p>
+              <div class="course-actions">
+                <a class="course-link" href="Hello_English_Navigate.html" aria-labelledby="Hello_English_Navigate-title Hello_English_Navigate-title-link"><span id="Hello_English_Navigate-title-link">Ver temario</span></a>
+                <button class="course-details" type="button" aria-expanded="false" aria-controls="Hello_English_Navigate-details" hidden>Ver detalles</button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="course" aria-labelledby="English_on_the_go-title" data-topics="básico gramática vocabulario lectura">
+            <div class="course-art" aria-hidden="true">
+              <img src="descargas/imagenes/portada/on-the-go.jpg" alt="" loading="lazy" decoding="async" draggable="false">
+            </div>
+            <div class="course-info">
+              <div class="course-copy">
+                <h3 id="English_on_the_go-title">English on the go!</h3>
+                <p class="course-level">Elemental a intermedio</p>
+              </div>
+              <p class="course-description" id="English_on_the_go-details">Practica comprensión auditiva y pronunciación con temas de familia, rutinas y vida en la ciudad.</p>
+              <div class="course-actions">
+                <a class="course-link" href="English_on_the_go.html" aria-labelledby="English_on_the_go-title English_on_the_go-title-link"><span id="English_on_the_go-title-link">Ver temario</span></a>
+                <button class="course-details" type="button" aria-expanded="false" aria-controls="English_on_the_go-details" hidden>Ver detalles</button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="course" aria-labelledby="English_explorer-title" data-topics="comida conversación básico">
+            <div class="course-art" aria-hidden="true">
+              <img src="descargas/imagenes/portada/explorer.jpg" alt="" loading="lazy" decoding="async" draggable="false">
+            </div>
+            <div class="course-info">
+              <div class="course-copy">
+                <h3 id="English_explorer-title">English Explorer</h3>
+                <p class="course-level">Elemental a intermedio</p>
+              </div>
+              <p class="course-description" id="English_explorer-details">Practica diálogos para pedir ayuda, hacer compras o pedir en un restaurante.</p>
+              <div class="course-actions">
+                <a class="course-link" href="English_explorer.html" aria-labelledby="English_explorer-title English_explorer-title-link"><span id="English_explorer-title-link">Ver temario</span></a>
+                <button class="course-details" type="button" aria-expanded="false" aria-controls="English_explorer-details" hidden>Ver detalles</button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="course" aria-labelledby="English_for_everyone-title" data-topics="principiante básico vocabulario">
+            <div class="course-art" aria-hidden="true">
+              <img src="descargas/imagenes/portada/everyone.jpg" alt="" loading="lazy" decoding="async" draggable="false">
+            </div>
+            <div class="course-info">
+              <div class="course-copy">
+                <h3 id="English_for_everyone-title">English for Everyone</h3>
+                <p class="course-level">Inicial y elemental</p>
+              </div>
+              <p class="course-description" id="English_for_everyone-details">Aprende a presentarte, hablar de tu familia y explicar a qué te dedicas.</p>
+              <div class="course-actions">
+                <a class="course-link" href="English_for_everyone.html" aria-labelledby="English_for_everyone-title English_for_everyone-title-link"><span id="English_for_everyone-title-link">Ver temario</span></a>
+                <button class="course-details" type="button" aria-expanded="false" aria-controls="English_for_everyone-details" hidden>Ver detalles</button>
+              </div>
+            </div>
+          </article>
         </li>
 
         <li>
-          <a class="course" href="Hello_English_Navigate.html">
-            <span class="course-icon">🧭</span>
-            <span class="course-text">
-              <strong>Hello English! Navigate</strong>
-              <small>Ruta guiada para seguir una secuencia clara de aprendizaje.</small>
-            </span>
-            <span class="arrow">›</span>
-          </a>
+          <article class="course" aria-labelledby="English_grammar-title" data-topics="presente simple presente continuo pasado simple presente perfecto verbos">
+            <div class="course-art" aria-hidden="true">
+              <img src="descargas/imagenes/portada/grammar.jpg" alt="" loading="lazy" decoding="async" draggable="false">
+            </div>
+            <div class="course-info">
+              <div class="course-copy">
+                <h3 id="English_grammar-title">English Grammar</h3>
+                <p class="course-level">Gramática</p>
+              </div>
+              <p class="course-description" id="English_grammar-details">Practica los tiempos del presente y del pasado con ejemplos y ejercicios.</p>
+              <div class="course-actions">
+                <a class="course-link" href="English_grammar.html" aria-labelledby="English_grammar-title English_grammar-title-link"><span id="English_grammar-title-link">Ver temario</span></a>
+                <button class="course-details" type="button" aria-expanded="false" aria-controls="English_grammar-details" hidden>Ver detalles</button>
+              </div>
+            </div>
+          </article>
         </li>
-
         <li>
-          <a class="course" href="English_on_the_go.html">
-            <span class="course-icon">🎧</span>
-            <span class="course-text">
-              <strong>English on the go!</strong>
-              <small>Escucha diaria para practicar inglés en cualquier momento.</small>
-            </span>
-            <span class="arrow">›</span>
-          </a>
+          <article class="course" aria-labelledby="English_pronunciation-title" data-topics="sonidos IPA AFI fonética">
+            <div class="course-art" aria-hidden="true">
+              <img src="descargas/imagenes/portada/pronunciation.jpg" alt="" loading="lazy" decoding="async" draggable="false">
+            </div>
+            <div class="course-info">
+              <div class="course-copy">
+                <h3 id="English_pronunciation-title">English Pronunciation</h3>
+                <p class="course-level">Pronunciación</p>
+              </div>
+              <p class="course-description" id="English_pronunciation-details">Distingue vocales y diptongos con el alfabeto fonético internacional.</p>
+              <div class="course-actions">
+                <a class="course-link" href="English_pronunciation.html" aria-labelledby="English_pronunciation-title English_pronunciation-title-link"><span id="English_pronunciation-title-link">Ver temario</span></a>
+                <button class="course-details" type="button" aria-expanded="false" aria-controls="English_pronunciation-details" hidden>Ver detalles</button>
+              </div>
+            </div>
+          </article>
         </li>
-
         <li>
-          <a class="course" href="English_explorer.html">
-            <span class="course-icon">🗺️</span>
-            <span class="course-text">
-              <strong>English Explorer</strong>
-              <small>Temas, conversación y comprensión para ampliar tu inglés.</small>
-            </span>
-            <span class="arrow">›</span>
-          </a>
+          <article class="course" aria-labelledby="English_vocabulary-title" data-topics="léxico palabras">
+            <div class="course-art" aria-hidden="true">
+              <img src="descargas/imagenes/portada/vocabulary.jpg" alt="" loading="lazy" decoding="async" draggable="false">
+            </div>
+            <div class="course-info">
+              <div class="course-copy">
+                <h3 id="English_vocabulary-title">English Vocabulary</h3>
+                <p class="course-level">Vocabulario</p>
+              </div>
+              <p class="course-description" id="English_vocabulary-details">Escucha y practica palabras sobre familia, salud, comida, compras y viajes.</p>
+              <div class="course-actions">
+                <a class="course-link" href="English_vocabulary.html" aria-labelledby="English_vocabulary-title English_vocabulary-title-link"><span id="English_vocabulary-title-link">Ver temario</span></a>
+                <button class="course-details" type="button" aria-expanded="false" aria-controls="English_vocabulary-details" hidden>Ver detalles</button>
+              </div>
+            </div>
+          </article>
         </li>
-
         <li>
-          <a class="course" href="English_for_everyone.html">
-            <span class="course-icon">🌍</span>
-            <span class="course-text">
-              <strong>English for everyone</strong>
-              <small>Base sólida para aprender desde cero y reforzar fundamentos.</small>
-            </span>
-            <span class="arrow">›</span>
-          </a>
+          <article class="course" aria-labelledby="English_for_business-title" data-topics="business negocios oficina profesional">
+            <div class="course-art" aria-hidden="true">
+              <img src="descargas/imagenes/portada/business.jpg" alt="" loading="lazy" decoding="async" draggable="false">
+            </div>
+            <div class="course-info">
+              <div class="course-copy">
+                <h3 id="English_for_business-title">English for Business</h3>
+                <p class="course-level">Inglés para el trabajo</p>
+              </div>
+              <p class="course-description" id="English_for_business-details">Preséntate ante nuevos colegas y aprende a describir tus tareas, habilidades y experiencia.</p>
+              <div class="course-actions">
+                <a class="course-link" href="English_for_business.html" aria-labelledby="English_for_business-title English_for_business-title-link"><span id="English_for_business-title-link">Ver temario</span></a>
+                <button class="course-details" type="button" aria-expanded="false" aria-controls="English_for_business-details" hidden>Ver detalles</button>
+              </div>
+            </div>
+          </article>
         </li>
-
         <li>
-          <a class="course" href="English_for_business.html">
-            <span class="course-icon">💼</span>
-            <span class="course-text">
-              <strong>English for Business</strong>
-              <small>Inglés para trabajo, reuniones y comunicación profesional.</small>
-            </span>
-            <span class="arrow">›</span>
-          </a>
+          <article class="course" aria-labelledby="English_for_nursing-title" data-topics="nursing salud hospital médico atención clínica">
+            <div class="course-art" aria-hidden="true">
+              <img src="descargas/imagenes/portada/nursing.jpg" alt="" loading="lazy" decoding="async" draggable="false">
+            </div>
+            <div class="course-info">
+              <div class="course-copy">
+                <h3 id="English_for_nursing-title">Medical English Pro</h3>
+                <p class="course-level">Inglés para enfermería</p>
+              </div>
+              <p class="course-description" id="English_for_nursing-details">Practica cómo verificar datos de pacientes y conversar sobre síntomas y medicamentos.</p>
+              <div class="course-actions">
+                <a class="course-link" href="English_for_nursing.html" aria-labelledby="English_for_nursing-title English_for_nursing-title-link"><span id="English_for_nursing-title-link">Ver temario</span></a>
+                <button class="course-details" type="button" aria-expanded="false" aria-controls="English_for_nursing-details" hidden>Ver detalles</button>
+              </div>
+            </div>
+          </article>
         </li>
-
-        <li>
-          <a class="course" href="English_grammar.html">
-            <span class="course-icon">📘</span>
-            <span class="course-text">
-              <strong>English Grammar</strong>
-              <small>Reglas claras, ejemplos simples y práctica gramatical.</small>
-            </span>
-            <span class="arrow">›</span>
-          </a>
-        </li>
-
-        <li>
-          <a class="course" href="English_pronunciation.html">
-            <span class="course-icon">🗣️</span>
-            <span class="course-text">
-              <strong>English Pronunciation</strong>
-              <small>Pronunciación, sonidos, IPA y práctica de speaking.</small>
-            </span>
-            <span class="arrow">›</span>
-          </a>
-        </li>
-
-        <li>
-          <a class="course" href="English_vocabulary.html">
-            <span class="course-icon">🧠</span>
-            <span class="course-text">
-              <strong>English Vocabulary</strong>
-              <small>Vocabulario por temas, niveles y situaciones reales.</small>
-            </span>
-            <span class="arrow">›</span>
-          </a>
-        </li>
-
-        <!--<li>
-          <a class="course" href="American_English_File.html">
-            <span class="course-icon">🇺🇸</span>
-            <span class="course-text">
-              <strong>American English File</strong>
-              <small>Enfoque americano con práctica guiada y material estructurado.</small>
-            </span>
-            <span class="arrow">›</span>
-          </a>
-        </li>-->
-
-        <li>
-          <a class="course" href="English_for_nursing.html">
-            <span class="course-icon">🇺🇸</span>
-            <span class="course-text">
-              <strong>English for Nursing</strong>
-              <small>Aprende a comunicarte con pacientes y profesionales de la salud en inglés</small>
-            </span>
-            <span class="arrow">›</span>
-          </a>
-        </li>
-
       </ul>
-
-      <div class="closing">
-        <span>✅</span>
-        <div>
-          <strong>Hello English!</strong> está pensado como una escuela digital organizada:
-          cursos claros, audio constante y materiales útiles para aprender inglés sin perderse entre contenidos sueltos.
-        </div>
+      <button class="carousel-side carousel-prev" type="button" aria-label="Ver rutas anteriores" aria-controls="route-track" hidden><span aria-hidden="true"></span></button>
+      <button class="carousel-side carousel-next" type="button" aria-label="Ver rutas siguientes" aria-controls="route-track" hidden><span aria-hidden="true"></span></button>
+      </div>
+      <div class="carousel-controls" hidden>
+        <p class="carousel-position"></p>
+        <button type="button" id="carousel-toggle" role="switch" aria-checked="true">
+          <span>Avance automático</span><span class="switch-track" aria-hidden="true"></span>
+        </button>
       </div>
     </section>
-
   </main>
 
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Hello English! Todos los derechos reservados.</p>
+      <nav aria-label="Navegación del pie de página">
+        <a href="#inicio">Volver arriba</a>
+      </nav>
+    </div>
+  </footer>
+  <a class="whatsapp-contact" href="https://wa.me/51910678526" target="_blank" rel="noopener" aria-label="Escribir a Hello English! por WhatsApp (abre en otra pestaña)">
+    <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true">
+      <path d="M12 2a10 10 0 0 0-8.65 15.02L2 22l5.12-1.32A10 10 0 1 0 12 2Zm0 18.23a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-2.99.77.8-2.9-.2-.31A8.23 8.23 0 1 1 12 20.23Zm4.52-6.17c-.25-.12-1.47-.73-1.7-.81-.22-.08-.39-.12-.55.13-.17.24-.64.8-.78.96-.14.16-.29.18-.53.06-.25-.13-1.05-.39-1.99-1.23-.73-.65-1.23-1.45-1.38-1.7-.14-.24-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.3-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.41-.56-.42h-.47c-.16 0-.43.06-.66.3-.23.25-.87.85-.87 2.07 0 1.22.89 2.39 1.01 2.56.13.16 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.07-.1-.23-.16-.48-.28Z"/>
+    </svg>
+  </a>
 </body>
 </html>
-
-
-
-
