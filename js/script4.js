@@ -24,27 +24,28 @@
 
   const button = document.getElementById("toggleBtn");
   const spans = page.querySelectorAll("#sufijo_23");
+  const paragraphs = page.querySelectorAll(".navigate-reading-translation");
 
   if (!button) return;
 
   let visible = false;
 
-  // Al cargar la página, la traducción queda oculta
-  spans.forEach(span => {
-    span.style.display = "none";
-  });
-
-  button.textContent = "Mostrar traducción";
-
-  button.addEventListener("click", () => {
-    visible = !visible;
-
+  function updateTranslation() {
     spans.forEach(span => {
       span.style.display = visible ? "inline" : "none";
     });
-
+    paragraphs.forEach(paragraph => {
+      paragraph.hidden = !visible;
+    });
+    button.setAttribute("aria-expanded", String(visible));
     button.textContent = visible
       ? "Ocultar traducción"
       : "Mostrar traducción";
+  }
+
+  updateTranslation();
+  button.addEventListener("click", () => {
+    visible = !visible;
+    updateTranslation();
   });
 });

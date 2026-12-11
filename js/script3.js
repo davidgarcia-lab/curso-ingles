@@ -53,19 +53,29 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
+  function moverResaltado(paso) {
+    const previo = contenedor.querySelector(".segment-highlight");
+    refrescarElementos();
+    let actual = elementosVisibles.indexOf(previo);
+    if (actual < 0 && previo?.matches(".navigate-reading-translation[hidden]")) {
+      actual = elementosVisibles.indexOf(previo.previousElementSibling);
+    }
+    actualizarResaltado(actual + paso);
+  }
+
   // 3. MANEJO DE EVENTOS (TECLADO)
   document.addEventListener("keydown", (e) => {
     if (["INPUT", "TEXTAREA"].includes(e.target.tagName) || e.target.isContentEditable) return;
 
     if (e.key === "Tab") {
       e.preventDefault();
-      e.shiftKey ? actualizarResaltado(indice - 1) : actualizarResaltado(indice + 1);
+      moverResaltado(e.shiftKey ? -1 : 1);
     } else if (e.key === "ArrowDown" || e.key === "ArrowRight") {
       e.preventDefault();
-      actualizarResaltado(indice + 1);
+      moverResaltado(1);
     } else if (e.key === "ArrowUp" || e.key === "ArrowLeft" || e.key === "Backspace") {
       e.preventDefault();
-      actualizarResaltado(indice - 1);
+      moverResaltado(-1);
     }
   });
 
@@ -80,7 +90,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (bloqueCercano && elementosVisibles.includes(bloqueCercano)) {
       actualizarResaltado(elementosVisibles.indexOf(bloqueCercano));
     } else {
-      actualizarResaltado(indice + 1);
+      moverResaltado(1);
     }
   });
 
@@ -94,7 +104,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const touchEndX = e.changedTouches[0].screenX;
     const diff = touchStartX - touchEndX;
     if (Math.abs(diff) > 60) {
-      diff > 0 ? actualizarResaltado(indice + 1) : actualizarResaltado(indice - 1);
+      moverResaltado(diff > 0 ? 1 : -1);
     }
   }, {passive: true});
 });

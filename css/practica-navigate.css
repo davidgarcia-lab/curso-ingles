@@ -219,3 +219,17 @@
   border-color: #24513a;
   background: #f4f9f5;
 }
+
+#texto .navigate-reading-original {
+  margin-block-end: .55rem;
+}
+
+#texto .navigate-reading-translation {
+  margin-block: .2rem 1.25rem;
+  padding-inline-start: .7rem;
+  box-shadow: inset 2px 0 #0f766e55;
+}
+
+#texto .navigate-reading-translation[hidden] {
+  display: none;
+}
