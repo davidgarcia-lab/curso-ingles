@@ -219,3 +219,38 @@
   border-color: #24513a;
   background: #f4f9f5;
 }
+/* Ejemplos y diálogos en English for Everyone Grammar. */
+.lesson-reader #texto span[id="sufijo_23"] {
+  font-style: italic;
+}
+
+.lesson-reader .lesson-exchange {
+  margin: 0 0 1.2em;
+  padding-inline-start: 1em;
+}
+
+.lesson-reader .lesson-exchange > p {
+  margin: 0;
+}
+
+.lesson-reader .lesson-exchange > p + p {
+  margin-block-start: 0.25em;
+}
+
+.lesson-reader :is(.lesson-examples, .lesson-comparison, .lesson-correction) {
+  margin-block: 0 1.2em;
+  list-style-type: disc;
+}
+
+.lesson-reader :is(.lesson-examples, .lesson-comparison, .lesson-correction) > li {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.lesson-reader :is(.lesson-examples, .lesson-comparison, .lesson-correction) > li + li {
+  margin-block-start: 0.25em;
+}
+
+.lesson-reader p:has(+ :is(.lesson-examples, .lesson-comparison, .lesson-correction)) {
+  margin-block-end: 0.35em;
+}

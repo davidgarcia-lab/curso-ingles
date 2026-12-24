@@ -1,0 +1,173 @@
+/* ============================================================
+   CLASE CON FORMATO DE LIBRO
+   Cargar DESPUÉS de estilos1.css y practica-everyone.css.
+   Todo cuelga de .lesson-book: no afecta a los demás cursos.
+   ============================================================ */
+
+.lesson-book {
+  --book-ink: #1b4965;
+  --book-red: #b03a2e;
+  --book-tint: #eef4f8;
+  --book-rule: #cbdfe9;
+  line-height: 1.7;
+}
+
+.lesson-book #texto p {
+  margin: 0 0 .9em;
+}
+
+/* Título de la unidad */
+.lesson-book #texto h2 {
+  margin: 0 0 1em;
+  padding-bottom: .6em;
+  border-bottom: 3px double var(--book-rule);
+  font-size: 1.6em;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+/* Secciones numeradas, como los apartados de un libro */
+.lesson-book #texto { counter-reset: seccion; }
+
+.lesson-book .lesson-section {
+  counter-increment: seccion;
+  margin-top: 2.6em;
+}
+
+.lesson-book .lesson-section > h3 {
+  display: flex;
+  align-items: center;
+  gap: .6em;
+  margin: 0 0 1em;
+  padding-bottom: .4em;
+  border-bottom: 1px solid var(--book-rule);
+  color: var(--book-ink);
+  font-size: 1.2em;
+  line-height: 1.3;
+}
+
+.lesson-book .lesson-section > h3::before {
+  content: counter(seccion);
+  flex: none;
+  width: 1.7em;
+  height: 1.7em;
+  border-radius: 6px;
+  background: var(--book-ink);
+  color: #fff;
+  font-size: .8em;
+  line-height: 1.7em;
+  text-align: center;
+}
+
+.lesson-book ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lesson-book li {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Entrada de diccionario: la expresión que se estudia */
+.lesson-book .vocabulary {
+  margin: 1.5em 0 .7em;
+  padding: .6em .9em;
+  border-radius: 8px;
+  background: var(--book-tint);
+}
+
+.lesson-book #texto .vocabulary p { margin: 0; }
+.lesson-book .vocabulary li + li { margin-top: .35em; }
+
+/* Ejemplos: sangrados, con peso normal para distinguirlos de la entrada */
+.lesson-book .examples {
+  margin: 0 0 1em;
+  padding-left: 1.2em;
+}
+
+.lesson-book #texto .examples p { margin: 0; }
+.lesson-book .examples li + li { margin-top: .35em; }
+
+.lesson-book .examples li {
+  position: relative;
+  padding-left: 1.1em;
+}
+
+.lesson-book .examples li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .72em;
+  width: .35em;
+  height: .35em;
+  border-radius: 50%;
+  background: var(--book-red);
+}
+
+.lesson-book .examples span { font-weight: 500 !important; }
+
+.lesson-book p:has(+ .examples),
+.lesson-book p:has(+ .vocabulary) { margin-bottom: .5em !important; }
+.lesson-book p + .vocabulary { margin-top: .5em; }
+
+/* Objetivo: listas compactas en columnas */
+.lesson-book .lesson-goals .vocabulary {
+  margin: .4em 0 1.2em;
+}
+
+.lesson-book .lesson-goals .vocabulary ul {
+  columns: 2;
+  column-gap: 2em;
+}
+
+.lesson-book .lesson-goals .vocabulary li {
+  margin: 0 0 .3em;
+  break-inside: avoid;
+}
+
+/* Historia: página de lectura */
+.lesson-book .reading {
+  margin: 1.2em 0;
+  padding: 1.4em 1.5em .6em;
+  border: 1px solid #e6dcc6;
+  border-radius: 8px;
+  background: #fdfaf3;
+}
+
+.lesson-book .reading em { font-style: normal; }
+
+.lesson-book .reading #sufijo_30 {
+  color: #243746;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.05em;
+  font-weight: 400;
+}
+
+.lesson-book .reading #sufijo_23 {
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* Gramática: recuadro de consulta */
+.lesson-book .lesson-section.grammar {
+  padding: 1.2em 1.3em .4em;
+  border: 1px solid var(--book-rule);
+  border-radius: 8px;
+}
+
+.lesson-book #texto strong { white-space: nowrap; }
+
+@media (max-width: 600px) {
+  .lesson-book #texto h2 { font-size: 1.35em; }
+  .lesson-book .lesson-goals .vocabulary ul { columns: 1; }
+  .lesson-book .examples { padding-left: .4em; }
+  .lesson-book .reading { padding: 1em 1em .3em; }
+  .lesson-book .lesson-section.grammar { padding: 1em 1em .2em; }
+}
+
+@media print {
+  .lesson-book #toggleBtn, .barra-clases { display: none; }
+  .lesson-book .vocabulary, .lesson-book .examples li { break-inside: avoid; }
+}
