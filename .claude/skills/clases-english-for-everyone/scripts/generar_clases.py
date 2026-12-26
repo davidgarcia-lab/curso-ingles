@@ -12,9 +12,11 @@ import html
 import re
 from pathlib import Path
 
-CLASES = {'objetivo': 'lesson-goals', 'idioms': 'lesson-idioms', 'historia': 'lesson-story',
+CLASES = {'lista': 'lesson-list', 'idiom': 'lesson-idiom', 'repaso': 'lesson-review',
+          'objetivo': 'lesson-goals', 'idioms': 'lesson-idioms', 'historia': 'lesson-story',
           'gramatica': 'grammar', 'pronunciacion': 'lesson-sounds', 'hablar': 'lesson-speaking',
           'escribir': 'lesson-writing', 'despedida': 'lesson-closing'}
+ENTRADAS = {'idioms', 'lista', 'idiom', 'repaso'}   # secciones donde se destacan las expresiones
 IPA = re.compile(r'(?<![\w/])/[^/\s][^/]*/')
 
 
@@ -192,17 +194,18 @@ def linea(texto, seccion, B, metas):
             crudo = ''.join(x for q, x in abierta)
             entera = re.search(r'[.?!…,;]["»]?$', tr) and not re.match(r'\s*[–,;:.?!)]', sig)
             en_pregunta = '¿' in crudo and '?' not in crudo
-            if entera and not en_pregunta and not crudo.endswith(' y ') and not any(q == 'T' for q, x in abierta):
-                cabeza = seccion == 'idioms' and not re.search(r'[.?!]["”]?$', t)
+            en_lista = seccion == 'lista' and abierta      # «la palabra [joy] – {alegría.}» no es una entrada
+            if entera and not en_pregunta and not en_lista and not crudo.endswith(' y ') and not any(q == 'T' for q, x in abierta):
+                cabeza = seccion in ENTRADAS and not re.search(r'[.?!]["”]?$', t)
                 clase = 'vocabulary' if cabeza else 'examples'
                 par = en(t) + ' – ' + es(tr)
                 parrafo(cerradas, seccion, B, metas)
-                if len(crudo.split()) == 1:                  # «Y», «O», «Pero»: no forma párrafo propio
+                if len(crudo.split()) == 1 and not crudo.rstrip().endswith(','):                  # «Y», «O», «Pero»: no forma párrafo propio
                     B.b.append(('raw', f'<div class="{clase}">\n<p>{pinta(abierta).strip()} {par}</p>\n</div>'))
                 else:
                     if abierta:
                         q, x = abierta[-1]
-                        x = x.rstrip()
+                        x = re.sub(r',$', ':', x.rstrip())      # «Por ejemplo,» → «Por ejemplo:»
                         abierta[-1] = (q, x)
                         if q == 'E' or not re.search(r'[,;:…]$', x):
                             abierta.append(('N', ':'))
@@ -227,7 +230,7 @@ def leccion(texto):
         if h and sec == 'inicio':
             out.append(h)
         elif h:
-            out.append(f'<section class="lesson-section {CLASES[sec]}">\n<h3>{esc(titulo)}</h3>\n{h}\n</section>')
+            out.append(f'<section class="lesson-section {CLASES[sec]}">\n<h3>{pinta(tokens(titulo))}</h3>\n{h}\n</section>')
 
     titulo = ''
     while i < len(L):
@@ -251,6 +254,9 @@ def leccion(texto):
     cierra()
     return t_en, '\n'.join(out)
 
+
+# Solo hay botón si la clase tiene traducciones ocultables (sufijo_23)
+BOTON = '<button id="toggleBtn">Mostrar traducción</button>\n'
 
 PAGINA = '''<!DOCTYPE html>
 <html lang="es">
@@ -286,8 +292,7 @@ PAGINA = '''<!DOCTYPE html>
 
 <div id="texto">
 
-<button id="toggleBtn">Mostrar traducción</button>
-{cuerpo}
+{boton}{cuerpo}
 
 </div>
 
@@ -315,11 +320,15 @@ def main():
     a.add_argument('--fuentes', required=True, type=Path)
     a.add_argument('--salida', required=True, type=Path)
     a.add_argument('--curso', required=True)
+    a.add_argument('--clases', help='solo estas clases: 3 o 1-10')
     o = a.parse_args()
+    lim = [int(x) for x in (o.clases or '0-9999').split('-')]
     fs = sorted(o.fuentes.glob('*.txt'), key=lambda p: int(p.stem))
     o.salida.mkdir(exist_ok=True)
     for f in fs:
         n = int(f.stem)
+        if not lim[0] <= n <= lim[-1]:
+            continue
         titulo, cuerpo = leccion(f.read_text(encoding='utf-8'))
         nav = ''
         if n > 1:
@@ -327,7 +336,7 @@ def main():
         if n < len(fs):
             nav += f'  <a href="{n + 1}.html" class="barra-siguiente" rel="next">Siguiente <span aria-hidden="true">&#8250;</span></a>\n'
         (o.salida / f'{n}.html').write_text(
-            PAGINA.format(n=n, titulo=esc(titulo), curso=o.curso, cuerpo=cuerpo, nav=nav), encoding='utf-8', newline='\n')
+            PAGINA.format(n=n, boton=BOTON if 'sufijo_23' in cuerpo else '', titulo=esc(titulo), curso=o.curso, cuerpo=cuerpo, nav=nav), encoding='utf-8', newline='\n')
         print(f'                <li><a href="{o.salida.name}/{n}.html" target="_blank">{n}. {esc(titulo)}</a></li>')
 
 

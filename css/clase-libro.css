@@ -171,3 +171,7 @@
   .lesson-book #toggleBtn, .barra-clases { display: none; }
   .lesson-book .vocabulary, .lesson-book .examples li { break-inside: avoid; }
 }
+
+/* Clases con un apartado por idiom: solo se numeran los idioms */
+.lesson-book :is(.lesson-list, .lesson-review) { counter-increment: none; }
+.lesson-book :is(.lesson-list, .lesson-review) > h3::before { content: none; }

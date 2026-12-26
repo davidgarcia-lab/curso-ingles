@@ -38,6 +38,19 @@ Comentario posterior a la historia.
 | `<< …` | traducción **nueva**, escrita por ti, de un párrafo de historia | `<span id="sufijo_23">` (la oculta el botón) |
 | `## clave\|Título` | sección; el título visible se puede cambiar (`idioms\|Proverbios`) | `<section>` + `<h3>` |
 
+Los libretos en formato de conversación, sin historia (Idioms 1 a 40; ejemplo: `fuentes/idioms/01.txt`), usan otras secciones después del saludo:
+
+```
+## lista|Expresiones de la clase
+Primero, distintas maneras de describir la edad.
+[Young at heart] – {Joven de espíritu.}
+## idiom|[Young at heart]
+Y ahora, el sexto idiom. [Young at heart] – {Joven de espíritu.} [Young at heart.] En español decimos…
+## repaso|Repaso
+```
+
+Hay un `## idiom` por cada expresión practicada, y el script los numera. Cada expresión que se repite sola en inglés lleva su propia marca. Sin líneas `<<` no aparece el botón de traducción.
+
 Reglas:
 
 - Conserva el 100 % del texto. Solo se eliminan las etiquetas `Speaker 1:` / `Speaker 2:`. Cada turno es una línea.
@@ -58,6 +71,8 @@ Desde la raíz del repositorio:
 python .claude/skills/clases-english-for-everyone/scripts/generar_clases.py --fuentes .claude/skills/clases-english-for-everyone/fuentes/idioms --salida english_everyone_idioms --curso "English for Everyone Idioms"
 ```
 
+Para regenerar solo algunas clases, agrega `--clases 1-10` (o `--clases 7`).
+
 El script imprime los `<li>` para `English_for_everyone.html`. Si el curso es nuevo, pégalos en un `<details>` como los demás. Después actualiza el buscador:
 
 ```
@@ -71,7 +86,7 @@ El script sobrescribe la carpeta de salida, así que los cambios hechos a mano e
 
 - Las listas del objetivo pasan a viñetas en columnas; ahí desaparecen las comas y la «y» final.
 - Las entradas van en `<div class="vocabulary">` y los ejemplos en `<div class="examples">`; la narración se corta en `<p>` antes y después.
-- Una narración que queda abierta antes de una lista recibe dos puntos («Empezamos con:»).
+- Una narración que queda abierta antes de una lista recibe dos puntos («Empezamos con:»); si acababa en coma, la coma se cambia («Por ejemplo:»).
 - Una pareja en medio de una frase se queda en su párrafo; si es una expresión del objetivo, la frase entera va destacada.
 
 ## 4. Verificar
