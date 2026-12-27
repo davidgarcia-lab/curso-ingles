@@ -127,8 +127,9 @@
   break-inside: avoid;
 }
 
-/* Historia: página de lectura */
-.lesson-book .reading {
+/* Historia: página de lectura.
+   .reading-book da el mismo formato en páginas sin .lesson-book (Grammar). */
+:is(.lesson-book .reading, .reading-book) {
   margin: 1.2em 0;
   padding: 1.4em 1.5em .6em;
   border: 1px solid #e6dcc6;
@@ -136,19 +137,22 @@
   background: #fdfaf3;
 }
 
-.lesson-book .reading em { font-style: normal; }
+:is(.lesson-book .reading, .reading-book) em { font-style: normal; }
 
-.lesson-book .reading #sufijo_30 {
+:is(.lesson-book .reading, .reading-book) #sufijo_30 {
   color: #243746;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.05em;
   font-weight: 400;
 }
 
-.lesson-book .reading #sufijo_23 {
+:is(.lesson-book .reading, .reading-book) #sufijo_23 {
   font-style: normal;
   font-weight: 400;
 }
+
+.reading-book { line-height: 1.7; }
+.reading-book p { margin: 0 0 .9em; }
 
 /* Gramática: recuadro de consulta */
 .lesson-book .lesson-section.grammar {
@@ -163,7 +167,7 @@
   .lesson-book #texto h2 { font-size: 1.35em; }
   .lesson-book .lesson-goals .vocabulary ul { columns: 1; }
   .lesson-book .examples { padding-left: .4em; }
-  .lesson-book .reading { padding: 1em 1em .3em; }
+  :is(.lesson-book .reading, .reading-book) { padding: 1em 1em .3em; }
   .lesson-book .lesson-section.grammar { padding: 1em 1em .2em; }
 }
 
