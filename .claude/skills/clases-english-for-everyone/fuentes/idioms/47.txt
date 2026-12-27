@@ -1,61 +1,101 @@
 Expressions with go and come – Expresiones con go y come
-¡Hola! ¡Qué bueno que volviste! Bienvenidos a un nuevo episodio de [English for everyone - idioms.] Hoy presentamos la clase titulada [Expressions with go and come] – {Expresiones con go y come.}
-## objetivo|Objetivo de la clase
-¡Hola! Nuestro objetivo será aprender a usar las siguientes expresiones. Con [go]: [go abroad, go fishing, go smoothly, go quiet, go crazy, go deaf, go bad, go out of fashion, go bankrupt] y [go missing.]
-Y con [come]: [come to a decision, come to an agreement, come to an end, come to a standstill, come close, come first, come last, come prepared, come to the rescue] y [come into view.]
-## idioms|Expresiones
-Ir y venir. Pero ya sospecho que aquí nadie camina.
-Poquitos. Con [go], muchas veces algo cambia de estado, y con frecuencia para mal. Con [come], se llega a algo. Empezamos con los que sí se mueven: [go abroad] – {ir al extranjero.} [We go abroad every summer.] – {Vamos al extranjero cada verano.}
-Sin [to], ¿verdad? No ["go to abroad"].
-Exacto, porque [abroad] ya incluye el lugar. [Go fishing] – {ir de pesca.} [My uncle goes fishing every summer.] – {Mi tío va de pesca todos los veranos.} Como [go shopping, go dancing.]
-Mi tío va de pesca y vuelve con atún en lata. [Go smoothly] – {salir bien, sin contratiempos.} [The move went smoothly.] – {La mudanza salió sin problemas.}
-[Smooth] es liso, sin baches. La puedes desear: [I hope everything goes smoothly.] – {Espero que todo salga bien.} Vamos con los cambios. [Go quiet] – {quedarse en silencio.}
-[The room went quiet when she came in.] – {La sala se quedó en silencio cuando ella entró.} Me imagino a la jefa.
-O a la novia. [Go crazy] – {volverse loco, de alegría o de rabia.} [The fans went crazy.] – {Los fanáticos se volvieron locos.} Ya vimos [go bananas], que es más graciosa.
-[Go deaf] – {quedarse sordo.} [Our old dog is going deaf.] – {Nuestro perro viejo se está quedando sordo.} También hay [go blind] – {quedarse ciego.} Y es más directa que [hard of hearing.]
-Sí, depende de con quién hables. [Go bad] – {echarse a perder.} Es la comida. [The milk has gone bad.] – {La leche se echó a perder.}
-Descubierta siempre con el primer sorbo. [Go out of fashion] – {pasar de moda.} [Those trousers went out of fashion years ago.] – {Esos pantalones pasaron de moda hace años.}
-Guárdalos, que en veinte años vuelven. [Go bankrupt] – {quebrar, irse a la bancarrota.} [The shop went bankrupt.] – {La tienda quebró.} Es la versión formal de [go belly up.]
-Y [go missing] – {desaparecer.} No dice por qué, solo que ya no está. [My keys have gone missing.] – {Mis llaves desaparecieron.} Lo digo a diario.
-También se usa en noticias serias, con personas. Entonces, todos esos [go] son un antes y un después: antes sonaba, y ahora está en silencio.
-Como nuestro [get] de la otra vez, pero hacia abajo. Vamos con [come]. [Come to a decision] – {llegar a una decisión.} [The judges have come to a decision.] – {Los jueces llegaron a una decisión.}
-Es más lenta y formal que [make a decision.] [Come to an agreement] – {llegar a un acuerdo.} [After two hours, we came to an agreement.] – {Después de dos horas, llegamos a un acuerdo.}
-En casa, para elegir una pizza. [Come to an end] – {terminar, llegar a su fin.} [The holidays came to an end.] – {Las vacaciones llegaron a su fin.} Suena a suspiro.
-[Come to a standstill] – {detenerse por completo.} [Stand still] es quedarse quieto. [The traffic came to a standstill.] – {El tráfico se detuvo por completo.}
-Es prima de [grind to a halt], que ya conocemos. Hasta aquí, siempre "llegar a". [Come close] – {estar a punto, faltar poquito.} [We came close to winning.] – {Estuvimos a punto de ganar.}
-Con [i-n-g] después. Duele un poco, ¿no? [Come first] – {llegar primero, ganar.} En Estados Unidos dicen [come in first.] [She came first in the race.] – {Llegó primera en la carrera.}
-Y [come last] – {llegar último.} [I came last, but I finished.] – {Llegué último, pero terminé.} Me la pongo en una camiseta. [Come first] también es ser lo más importante: [My family comes first.] – {Mi familia es lo primero.}
-Me gusta más esa. [Come prepared] – {venir preparado.} [It's going to rain, so come prepared.] – {Va a llover, así que ven preparado.}
-Mi mamá viene preparada hasta para un terremoto: linterna, galletas, aguja e hilo. [Come to the rescue] – {acudir al rescate.}
-[My sister came to the rescue with her car.] – {Mi hermana acudió al rescate con su auto.} No hace falta una capa. Y [come into view] – {aparecer, empezar a verse.}
-[After the hill, the lake came into view.] – {Después del cerro, apareció el lago.} Tú no te mueves hacia él, él parece venir hacia ti.
-Muy buena descripción. Un caso para cerrar: abres la refrigeradora después de un mes de viaje.
-[Everything has gone bad.] – {Todo se echó a perder.} Y mi vecina [comes to the rescue] con una sopa. – {Y mi vecina acude al rescate.}
-La del gato, seguro.
-La misma. Te devuelvo la pregunta: tu hijo toca la flauta, y de pronto no se oye nada.
-[The house goes quiet, and I go crazy with joy.] – {La casa queda en silencio, y yo me vuelvo loca de alegría.} Dura tres minutos.
-¿Y cuando vuelve a tocar?
-[Everything comes to a standstill.] – {Todo se detiene.} Hasta los perros del barrio. Pero está mejorando, y el próximo mes toca en su colegio.
-Avísame. [I'll come prepared.] – {Iré preparado.} Con aplausos, no con tapones.
-Más te vale.
-## historia|Historia
-Continuemos con la historia. El mar vuelve, la puerta no se abre, y Duchess no aparece.
-["She can't go missing now," says Hugo. "Duchess!" Everybody goes quiet. There is only the sea, and it is coming back. Then Lily hears something strange: a small bell. It isn't on the beach. It isn't on the rocks. The sound is coming from under their feet.]
-<< «No puede desaparecer ahora», dice Hugo. «¡Duchess!». Todos se quedan en silencio. Solo está el mar, y ya viene de vuelta. Entonces Lily oye algo extraño: una campanita. No está en la playa. No está en las rocas. El sonido viene de debajo de sus pies.
-["She's inside!" shouts Nina. "She's behind the door!" It is impossible, but the bell rings again. "Then there is another way in," says Lily. She turns around and looks up. In the first light of the day, the lighthouse comes into view, tall and white. At the bottom, there is a broken window, just big enough for a goat.]
-<< «¡Está adentro!», grita Nina. «¡Está detrás de la puerta!». Es imposible, pero la campanita vuelve a sonar. «Entonces hay otra entrada», dice Lily. Se da vuelta y mira hacia arriba. Con la primera luz del día aparece el faro, alto y blanco. Abajo hay una ventana rota, justo del tamaño de una cabra.
-[The first wave covers their boots. Walter is still pulling the handle. "Leave it, Walter!" says Rose. He comes close to opening it, and then the sea comes to a decision for him. They run. When they look back, the red door has gone, as if it had never been there.]
-<< La primera ola les cubre las botas. Walter sigue jalando la manija. «¡Déjala, Walter!», dice Rose. Está a punto de abrirla, y entonces el mar toma la decisión por él. Corren. Cuando miran atrás, la puerta roja ya no está, como si nunca hubiera estado ahí.
-[They climb the rocks, wet and out of breath. The door of the lighthouse isn't locked. Behind an old cupboard, there is a hole, and then stairs, going down into the rock. On the second step, there is half a tablecloth. "Good girl," whispers Hugo. "Good, terrible girl."]
-<< Suben por las rocas, mojados y sin aliento. La puerta del faro no está con llave. Detrás de un armario viejo hay un agujero y luego una escalera que baja por dentro de la roca. En el segundo escalón hay medio mantel. «Buena chica», susurra Hugo. «Buena y terrible chica».
-El mantel mordido como migas de pan. Esa cabra merece un aumento.
-## gramatica|Gramática
-Miremos un detalle de gramática. [Go] es alejarse, y [come], acercarse a quien habla. [Come here!] – {¡Ven aquí!} [Go there!] – {¡Ve allá!} Y si alguien te llama, respondes: [I'm coming!] – {¡Ya voy!} No ["I'm going"].
-## pronunciacion|Pronunciación
-Es hora de practicar la pronunciación. [Abroad] se dice /əˈbrɔːd/ y [deaf], /def/, con e corta. Dilo en voz alta: [go abroad, go deaf.]
-## hablar|A hablar
-Pasemos a hablar. [Who came to your rescue?] – {¿Quién acudió a tu rescate?} [My brother, when I lost my wallet.] – {Mi hermano, cuando perdí la billetera.}
-## escribir|A escribir
-Para practicar la escritura, buenos deseos: [Good luck with the move! I hope it goes smoothly.] – {¡Suerte con la mudanza! Espero que todo salga bien.}
-## despedida|Hasta la próxima
-La próxima vez veremos expresiones con [pay, hold, catch] y [keep], y bajaremos por esa escalera. [See you!] – {¡Nos vemos!}
+¡Qué gusto encontrarnos de nuevo en [English for everyone - idioms]. Clase cuarenta y siete, [Expressions with go and come] – {Expresiones con go y come.}
+Tengo una pregunta difícil. ¿Cómo puede irse la leche si sigue dentro del refrigerador?
+¿La dejaste ahí desde el mes pasado?
+Creo que acabas de resolver el misterio.
+¡Jajaja! Hoy escucharemos veinte expresiones y practicaremos ocho para hablar de cambios, situaciones que se complican y acuerdos que por fin se consiguen.
+## lista|Expresiones de la clase
+Las diez primeras llevan [go.]
+[Go fishing] – {Ir a pescar.}
+[Go abroad] – {Viajar al extranjero.}
+[Go crazy] – {Volverse loco de emoción o desesperación.}
+[Go deaf] – {Perder la audición.}
+[Go out of fashion] – {Pasar de moda.}
+[Go bad] – {Echarse a perder.}
+[Go smoothly] – {Salir sin contratiempos.}
+[Go quiet] – {Quedarse en silencio.}
+[Go bankrupt] – {Irse a la quiebra.}
+[Go missing] – {Desaparecer.}
+Ahora vienen las diez con [come.]
+[Come to a standstill] – {Detenerse por completo.}
+[Come close to] – {Estar a punto de.}
+[Come to a decision] – {Tomar una decisión.}
+[Come to an end] – {Llegar a su fin.}
+[Come in first] – {Quedar en primer lugar.}
+[Come prepared] – {Venir preparado.}
+[Come to an agreement] – {Llegar a un acuerdo.}
+[Come in last] – {Quedar en último lugar.}
+[Come to the rescue] – {Acudir al rescate.}
+[Come into view] – {Aparecer a la vista.}
+## idiom|[Go bad]
+Pasemos al primer ejemplo clave. [Go bad] – {Echarse a perder.} [Go bad.] Volvamos a la leche. Aquí lo importante es el cambio en el estado del alimento. Puede quedarse exactamente donde estaba y aun así estropearse.
+Escucha este ejemplo. [The milk has gone bad.] – {La leche se ha echado a perder.}
+Prueba con esta frase. [These peaches will go bad if we leave them in the sun.] – {Estos duraznos se van a malograr si los dejamos al sol.}
+¿Cómo se lo dirías a alguien que acaba de abrir el refrigerador?
+[I think the soup has gone bad. It smells strange.] – {Creo que la sopa se echó a perder. Huele raro.}
+## idiom|[Go out of fashion]
+Fíjate en el segundo ejemplo clave. [Go out of fashion] – {Pasar de moda.} Escúchalo de nuevo. [Go out of fashion.] Aquí también hay un cambio. Algo que antes era popular deja de usarse tanto. Puede ser ropa, un peinado o una costumbre.
+Así podría sonar. [Those jackets went out of fashion years ago.] – {Esas casacas pasaron de moda hace años.}
+¿Me estás diciendo que renueve mi guardarropa?
+¡Jajaja! Guarda esa casaca unos años más y tal vez vuelva a estar de moda.
+¿Y en otro contexto? [Some things never go out of fashion.] – {Hay cosas que nunca pasan de moda.}
+[Do you think handwritten letters will ever go out of fashion?] – {¿Crees que las cartas escritas a mano pasarán de moda algún día?}
+## idiom|[Go smoothly]
+Aquí viene el tercer ejemplo clave. [Go smoothly] – {Salir sin contratiempos.} [Go smoothly.] Imagina un camino sin baches. Esa misma sensación de avanzar sin problemas sirve para describir un evento o un proceso.
+Escucha cómo se usa. [Everything went smoothly at the airport.] – {Todo salió sin problemas en el aeropuerto.}
+¿Incluso con las seis maletas de mi tía?
+Especialmente porque las llevó ella.
+También puedes decir, [I hope your first day goes smoothly.] – {Espero que tu primer día transcurra sin contratiempos.}
+[The move went more smoothly than we expected.] – {La mudanza salió mejor de lo que esperábamos.}
+Me encanta esa frase para tranquilizar a alguien que se quedó esperando noticias.
+## idiom|[Go missing]
+Veamos el cuarto ejemplo clave. [Go missing] – {Desaparecer.} Quédate con la expresión completa. [Go missing.] Cuando algo estaba en su sitio y ahora nadie lo encuentra, puedes describir la desaparición sin acusar a nadie.
+Por ejemplo, [My keys went missing during the party.] – {Mis llaves desaparecieron durante la fiesta.}
+Va otro ejemplo. [Two pages have gone missing from this report.] – {Faltan dos páginas de este informe.}
+¿También se usa cuando se pierde una mascota?
+Sí. Escucha cómo damos el último lugar donde la vieron.
+[Our dog went missing near the park yesterday.] – {Nuestro perro desapareció ayer cerca del parque.}
+En ese caso la expresión comunica una preocupación real.
+## idiom|[Come to a standstill]
+Llegamos al quinto ejemplo clave. [Come to a standstill] – {Detenerse por completo.} [Come to a standstill.] Ahora imagina una avenida en hora punta. Los autos primero avanzan lentamente y después todo se detiene.
+Imagina esta situación. [Traffic came to a standstill after the accident.] – {El tráfico se detuvo por completo después del accidente.}
+¿También sirve cuando nadie logra avanzar en un proyecto?
+Cambiemos de situación. [Work came to a standstill when the power went out.] – {El trabajo se paralizó cuando se cortó la luz.}
+[The talks came to a standstill over the price.] – {Las negociaciones se estancaron por el tema del precio.}
+Aquí el proceso se detuvo. Todavía existe la posibilidad de retomarlo.
+## idiom|[Come close to]
+Seguimos con el sexto ejemplo clave. [Come close to] – {Estar a punto de.} Una vez más. [Come close to.] Escucha esta frase y dime si alcancé el avión.
+Aquí tienes un ejemplo. [I came close to missing my flight.] – {Estuve a punto de perder el vuelo.}
+¡Sí lo alcanzaste! Aunque apuesto a que corriste por todo el aeropuerto.
+Hasta me aplaudieron al llegar. Esta expresión indica que algo estuvo muy cerca de ocurrir.
+Otro caso sería este. [Our team came close to winning the final.] – {Nuestro equipo estuvo a punto de ganar la final.}
+Y a veces se trata de una decisión que casi tomas.
+[I came close to selling my guitar.] – {Estuve a punto de vender mi guitarra.}
+## idiom|[Come to an agreement]
+Ahora, el séptimo ejemplo clave. [Come to an agreement] – {Llegar a un acuerdo.} [Come to an agreement.] Hace un momento las negociaciones estaban paralizadas. Ahora ambas partes encuentran una propuesta que pueden aceptar.
+En una frase sería así. [We finally came to an agreement on the price.] – {Finalmente llegamos a un acuerdo sobre el precio.}
+Prueba con esta frase. [The neighbors came to an agreement about parking.] – {Los vecinos llegaron a un acuerdo sobre el estacionamiento.}
+Me interesa la diferencia entre decidir y ponerse de acuerdo.
+[I came to a decision after a long walk.] – {Tomé una decisión después de una larga caminata.}
+[We came to an agreement after a long discussion.] – {Llegamos a un acuerdo después de una larga discusión.}
+¡Claro! Para el acuerdo necesito que alguien más acepte la propuesta.
+## idiom|[Come to the rescue]
+Vamos con el octavo ejemplo clave. [Come to the rescue] – {Acudir al rescate.} Escucha cómo suena. [Come to the rescue.] Piensa en alguien que aparece justo cuando necesitas ayuda. Puede ser un rescate real o una forma divertida de agradecer un favor cotidiano.
+Escucha este ejemplo. [The lifeguard came to the rescue when a swimmer called for help.] – {El salvavidas acudió al rescate cuando un nadador pidió ayuda.}
+¿Y en otro contexto? [My sister came to the rescue with a spare key.] – {Mi hermana vino al rescate con una llave de repuesto.}
+Hasta una cosa puede salvarte el día.
+[My phone died, but a paper map came to the rescue.] – {Mi celular se quedó sin batería, pero un mapa de papel me sacó del apuro.}
+¡Y tú que decías que los mapas habían pasado de moda!
+## repaso|Repaso
+Te propongo recordar las expresiones a través de ocho momentos concretos.
+La leche ya se malogró. [Go bad] – {Echarse a perder.}
+Un estilo de ropa dejó de ser popular. [Go out of fashion] – {Pasar de moda.}
+Tu mudanza salió sin problemas. [Go smoothly] – {Salir sin contratiempos.}
+Las llaves desaparecieron durante una fiesta. [Go missing] – {Desaparecer.}
+El tráfico quedó completamente paralizado. [Come to a standstill] – {Detenerse por completo.}
+Por poco pierdes el vuelo. [Come close to] – {Estar a punto de.}
+Las dos partes aceptaron el precio. [Come to an agreement] – {Llegar a un acuerdo.}
+Tu hermana apareció justo cuando necesitabas ayuda. [Come to the rescue] – {Acudir al rescate.}
+Te tengo una buena noticia. [The keys were in my jacket.] – {Las llaves estaban en mi casaca.}
+¿En esa que pasó de moda?
+¡Jajaja! Esa misma. En la próxima clase practicaremos expresiones con otros cuatro verbos. ¡Nos escuchamos pronto!

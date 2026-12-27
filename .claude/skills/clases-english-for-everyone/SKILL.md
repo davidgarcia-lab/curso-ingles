@@ -10,7 +10,7 @@ No escribas el HTML a mano: para corregir una clase, edita su `.txt` y vuelve a 
 
 ## 1. Marcar el libreto
 
-Un archivo por clase: `fuentes/<curso>/NN.txt` (ejemplo completo: `fuentes/idioms/31.txt`).
+Un archivo por clase: `fuentes/<curso>/NN.txt` (ejemplos: `fuentes/idioms/`).
 
 ```
 English title – Título en español
@@ -38,7 +38,7 @@ Comentario posterior a la historia.
 | `<< …` | traducción **nueva**, escrita por ti, de un párrafo de historia | `<span id="sufijo_23">` (la oculta el botón) |
 | `## clave\|Título` | sección; el título visible se puede cambiar (`idioms\|Proverbios`) | `<section>` + `<h3>` |
 
-Los libretos en formato de conversación, sin historia (Idioms 1 a 40; ejemplo: `fuentes/idioms/01.txt`), usan otras secciones después del saludo:
+Los libretos en formato de conversación, sin historia (las 54 clases de Idioms; ejemplo: `fuentes/idioms/01.txt`), usan otras secciones después del saludo:
 
 ```
 ## lista|Expresiones de la clase
@@ -49,7 +49,7 @@ Y ahora, el sexto idiom. [Young at heart] – {Joven de espíritu.} [Young at he
 ## repaso|Repaso
 ```
 
-Hay un `## idiom` por cada expresión practicada, y el script los numera. Cada expresión que se repite sola en inglés lleva su propia marca. Sin líneas `<<` no aparece el botón de traducción.
+Hay un `## idiom` por cada expresión practicada, y el script los numera. Si la clase contrasta palabras en grupos (Idioms 52 y 53), hay uno por grupo: `## idiom|[Look at] / [See] / [Watch]`. Cada expresión que se repite sola en inglés lleva su propia marca. Sin líneas `<<` no aparece el botón de traducción.
 
 Reglas:
 
