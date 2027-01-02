@@ -151,6 +151,14 @@
   font-weight: 400;
 }
 
+/* English on the go marca el inglés con sufijo_20 */
+.reading-book #sufijo_20 {
+  color: #243746;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.05em;
+  font-weight: 400;
+}
+
 .reading-book { line-height: 1.7; }
 .reading-book p { margin: 0 0 .9em; }
 
